@@ -1,8 +1,3 @@
----
-title: "Modular 75mm Whoop Frame"
-date: 2023-10-01
-layout: post
----
 The point of this project was to get my tiny whoop quad flying again, since the injection molded frames I ordered were taking far too long to arrive. 
 
 ## Frame

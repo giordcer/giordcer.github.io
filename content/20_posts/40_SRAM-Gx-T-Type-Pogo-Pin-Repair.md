@@ -1,10 +1,3 @@
----
-title: "SRAM T-Type Pogo Pin Repair"
-date: 2025-10-22
-layout: post
-order: 2
----
-
 How to fix a dead Sram T-Type/Transmission derailleur. There is no official Sram process plan to do this repair. It will void your warranty. As far as I am aware, this will be the first full tutorial on the internet for this particular repair.
 
 ![IMG_3310.jpeg](/assets/IMG_3310.jpeg)
