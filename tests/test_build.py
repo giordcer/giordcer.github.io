@@ -79,7 +79,7 @@ class BuildTests(unittest.TestCase):
         self.assertIn("IMG_3301%201.jpeg", sram)
         missing = self.read("404.html")
         self.assertIn("Page not found", missing)
-        self.assertIn("Cambria, Georgia, serif", self.read("site.css"))
+        self.assertIn('"Helvetica Neue", Helvetica, Arial, sans-serif', self.read("site.css"))
 
 
 if __name__ == "__main__":
