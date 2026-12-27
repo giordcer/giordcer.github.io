@@ -1,8 +1,3 @@
----
-title: "Krakwing Build Notes"
-date: 2025-05-14
-layout: post
----
 [[Krakwing Build Instructions]]
 [[Krakwing Board]]
 #rc

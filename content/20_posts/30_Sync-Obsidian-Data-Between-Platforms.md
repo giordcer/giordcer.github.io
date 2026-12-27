@@ -1,8 +1,3 @@
----
-title: "Sync Obsidian Data Between Platforms"
-date: 2025-03-22
-layout: post
----
 Data sync is very important to me. I want to work quickly and effectively at my desk and leave the house and pick up where I left off on the go. Here I'll discuss some different options, their pros and cons, and what I ended up going with.
 
 ## Ways to sync between Linux and other platforms
